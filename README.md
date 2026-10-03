@@ -19,7 +19,7 @@ Whether you are watching a movie on VLC or Plex, or listening to a playlist on S
 
 PlayPair is portable, which means you don't need to install anything. Just download and run it.
 
-1. **Download the App**: Grab the ZIP folder here: [PlayPair-Portable.zip](file:///d:/playpair/PlayPair-Portable.zip)
+1. **Download the App**: Grab the ZIP folder here: [PlayPair-Portable.zip](https://github.com/Hexraei/PlayPair/raw/main/PlayPair-Portable.zip)
 2. **Extract**: Unzip the folder to any folder on your computer.
 3. **Run**: Double-click `PlayPair.exe`. It will open and connect automatically to our free shared server.
 
